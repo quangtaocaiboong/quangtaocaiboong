@@ -55,12 +55,12 @@ Only add a cover image if it's a real screenshot of the project.
 <img src="./assets/title-github.svg" width="100%" alt="03 GitHub" />
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=quangtaocaiboong&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&border_radius=0&bg_color=F2F0EB&title_color=FF4F00&icon_color=111111&text_color=111111&ring_color=FF4F00" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=quangtaocaiboong&layout=compact&langs_count=8&hide_border=true&border_radius=0&bg_color=F2F0EB&title_color=FF4F00&text_color=111111" alt="Most used languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=quangtaocaiboong&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&border_radius=0&bg_color=0E0E0E&title_color=FF4F00&icon_color=F2F0EB&text_color=F2F0EB&ring_color=FF4F00" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=quangtaocaiboong&layout=compact&langs_count=8&hide_border=true&border_radius=0&bg_color=0E0E0E&title_color=FF4F00&text_color=F2F0EB" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=quangtaocaiboong&bg_color=F2F0EB&color=6E6E6E&line=FF4F00&point=111111&area=true&area_color=FF4F00&hide_border=true&radius=0&custom_title=Contribution%20activity" alt="Contribution activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=quangtaocaiboong&bg_color=0E0E0E&color=8C8C8C&line=FF4F00&point=F2F0EB&area=true&area_color=FF4F00&hide_border=true&radius=0&custom_title=Contribution%20activity" alt="Contribution activity graph" />
 </p>
 
 <p align="center">
