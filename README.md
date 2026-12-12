@@ -1,33 +1,23 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="La Quang Huy — Full-stack engineer. Product-minded developer. 6+ years in production. Based in Ho Chi Minh City. Web, mobile, backend and AI." />
-</p>
-
-<p align="center">
-  <a href="https://github.com/quangtaocaiboong"><img src="https://img.shields.io/badge/GitHub-quangtaocaiboong-111111?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="mailto:laquanghuy231100@gmail.com"><img src="https://img.shields.io/badge/Email-laquanghuy231100%40gmail.com-FF4F00?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Based_in-Ho_Chi_Minh_City-111111?style=flat-square&logo=googlemaps&logoColor=white" alt="Based in Ho Chi Minh City" />
-</p>
-
-<p align="center">
-  <img src="./assets/manifesto.svg" width="100%" alt="Statement: I don't just write features. I build products, end to end. UI to production; six years in; now AI." />
+  <img src="./assets/hero.svg" width="100%" alt="La Quang Huy — full-stack engineer who ships products, not just features. 6+ years in production. Based in Ho Chi Minh City. M.Sc. Computer Science at HCMUT. Exploring AI: RAG, agents, MCP." />
 </p>
 
 <br>
 
-<img src="./assets/title-about.svg" width="100%" alt="01 About" />
+<img src="./assets/title-about.svg" width="100%" alt="01 — About" />
 
 I'm **La Quang Huy**, a full-stack engineer with **6+ years** of turning ideas into products people actually use. I work across the whole stack — **frontend, backend, mobile, database design and cloud infrastructure** — and I'm most at home in TypeScript-first codebases where architecture, performance and clean state management matter. Lately, most of my curiosity goes into **AI and modern software architecture**.
 
 <p align="center">
-  <img src="./assets/about.svg" width="100%" alt="At a glance: 6+ years full-stack; end-to-end frontend, backend and mobile; database and cloud; AI. Domains: real estate and luxury services, eCommerce and B2B marketplace, social platforms, logistics, SaaS, AI-native products, payments, mini-app ecosystems, tech consulting. Principles: own the whole loop, type-safe by default, measure then optimise, same standard anywhere. Education: M.Sc. Computer Science HCMUT 2024–2026; Information Technology HCMUTE 2018–2022; Scrum Practice, Axon Active 2022; IELTS 6.5; Vietnamese native." />
+  <img src="./assets/about.svg" width="100%" alt="Why me: I don't just write features, I build products end to end. How I work: own the whole loop, type-safe by default, measure then optimise, same standard anywhere. Domains: real estate and luxury, eCommerce and B2B, social platforms, logistics, SaaS, AI-native products, payments, mini-app ecosystems, tech consulting. Education: M.Sc. Computer Science, HCMUT 2024–2026; Information Technology, HCMUTE 2018–2022; Scrum Practice, Axon Active 2022; English (IELTS 6.5) and Vietnamese." />
 </p>
 
 <br>
 
-<img src="./assets/title-stack.svg" width="100%" alt="02 Stack" />
+<img src="./assets/title-stack.svg" width="100%" alt="02 — Tech stack" />
 
 <p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="Tech stack — Frontend: React, Next.js, Vue, Nuxt, TypeScript, JavaScript, Astro, Tailwind, shadcn/ui, Redux, TanStack Query, HTML5, CSS. Backend: Node.js, Express, Spring Boot, Java, Laravel, PHP, Python, Flask, FastAPI, GraphQL, Kafka. Mobile: React Native, Expo, Flutter, SwiftUI. Data: PostgreSQL, MySQL, MongoDB, Redis, Supabase. Cloud and DevOps: AWS, GCP, Docker, Kubernetes, Nginx, GitHub Actions, GitLab CI, Jenkins, Git. AI: LangChain, Claude, GPT, RAG, MCP. Quality: Jest, Cypress, Datadog, New Relic, Jira." />
+  <img src="./assets/stack.svg" width="100%" alt="Tech stack — Frontend: React, Next.js, Vue, Nuxt, TypeScript, JavaScript, Astro, Tailwind, shadcn/ui, Redux, TanStack Query, HTML5, CSS. Backend: Node.js, Express, Spring Boot, Java, Laravel, PHP, Python, Flask, FastAPI, GraphQL, Kafka. Mobile: React Native, Expo, Flutter, SwiftUI. Data: PostgreSQL, MySQL, MongoDB, Redis, Supabase. AI: LangChain, Claude, GPT, RAG, MCP. Cloud and DevOps: AWS, GCP, Docker, Kubernetes, Nginx, GitHub Actions, GitLab CI, Jenkins, Git. Quality: Jest, Cypress, Datadog, New Relic, Jira." />
 </p>
 
 <!--
@@ -52,15 +42,15 @@ Only add a cover image if it's a real screenshot of the project.
 
 <br>
 
-<img src="./assets/title-github.svg" width="100%" alt="03 GitHub" />
+<img src="./assets/title-github.svg" width="100%" alt="03 — GitHub" />
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=quangtaocaiboong&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&border_radius=0&bg_color=0E0E0E&title_color=FF4F00&icon_color=F2F0EB&text_color=F2F0EB&ring_color=FF4F00" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=quangtaocaiboong&layout=compact&langs_count=8&hide_border=true&border_radius=0&bg_color=0E0E0E&title_color=FF4F00&text_color=F2F0EB" alt="Most used languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=quangtaocaiboong&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&border_radius=20&bg_color=111111&title_color=D2F65A&icon_color=D2F65A&text_color=EDEDED&ring_color=D2F65A" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=quangtaocaiboong&layout=compact&langs_count=8&hide_border=true&border_radius=20&bg_color=111111&title_color=D2F65A&text_color=EDEDED" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=quangtaocaiboong&bg_color=0E0E0E&color=8C8C8C&line=FF4F00&point=F2F0EB&area=true&area_color=FF4F00&hide_border=true&radius=0&custom_title=Contribution%20activity" alt="Contribution activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=quangtaocaiboong&bg_color=111111&color=8A8A8A&line=D2F65A&point=EDEDED&area=true&area_color=D2F65A&hide_border=true&radius=20&custom_title=Contribution%20activity" alt="Contribution activity graph" />
 </p>
 
 <p align="center">
@@ -73,12 +63,10 @@ Only add a cover image if it's a real screenshot of the project.
 
 <br>
 
-<img src="./assets/title-contact.svg" width="100%" alt="04 Contact" />
+<img src="./assets/title-contact.svg" width="100%" alt="04 — Get in touch" />
 
-Always happy to talk about product engineering, AI in real-world apps, or a problem you're stuck on. The fastest way to reach me is email.
-
-<p>
-  <a href="mailto:laquanghuy231100@gmail.com"><img src="https://img.shields.io/badge/Say_hello-laquanghuy231100%40gmail.com-FF4F00?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
+<p align="center">
+  <img src="./assets/contact.svg" width="100%" alt="Contact card — my email address is shown in the image" />
 </p>
 
 <p align="center"><sub>La Quang Huy · Ho Chi Minh City · 2026</sub></p>
