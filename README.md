@@ -3,15 +3,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/quangtaocaiboong"><img src="https://img.shields.io/badge/GitHub-quangtaocaiboong-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="mailto:laquanghuy231100@gmail.com"><img src="https://img.shields.io/badge/Email-laquanghuy231100%40gmail.com-3B82F6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Based_in-Ho_Chi_Minh_City-8B5CF6?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Ho Chi Minh City" />
+  <a href="https://github.com/quangtaocaiboong"><img src="https://img.shields.io/badge/GitHub-quangtaocaiboong-1C1A17?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:laquanghuy231100@gmail.com"><img src="https://img.shields.io/badge/Email-laquanghuy231100%40gmail.com-C8322B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/S%C3%A0i_G%C3%B2n-Vi%E1%BB%87t_Nam-2F6B5F?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Ho Chi Minh City" />
 </p>
 
 <br>
 
 <p align="center">
-  <img src="./assets/manifesto.svg" width="100%" alt="Why me: I don't just write features. I build products, end to end. UI, APIs, mobile apps, databases, cloud and now AI." />
+  <img src="./assets/manifesto.svg" width="100%" alt="A postcard from Saigon — Why me: I don't just write features. I build products, end to end. UI, APIs, mobile apps, databases, cloud and now AI. — Huy" />
 </p>
 
 <br>
@@ -63,12 +63,12 @@ Only add a cover image if it's a real screenshot of the project.
 <img src="./assets/title-github.svg" width="100%" alt="03 — On GitHub" />
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=quangtaocaiboong&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&border_radius=16&bg_color=111827&title_color=3B82F6&icon_color=8B5CF6&text_color=D1D5DB&ring_color=06B6D4" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=quangtaocaiboong&layout=compact&langs_count=8&hide_border=true&border_radius=16&bg_color=111827&title_color=3B82F6&text_color=D1D5DB" alt="Most used languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=quangtaocaiboong&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&border_radius=16&bg_color=F4EDE1&title_color=C8322B&icon_color=2F6B5F&text_color=1C1A17&ring_color=C8322B" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=quangtaocaiboong&layout=compact&langs_count=8&hide_border=true&border_radius=16&bg_color=F4EDE1&title_color=C8322B&text_color=1C1A17" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=quangtaocaiboong&bg_color=111827&color=9CA3AF&line=8B5CF6&point=06B6D4&area=true&area_color=3B82F6&hide_border=true&radius=16&custom_title=Contribution%20activity" alt="Contribution activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=quangtaocaiboong&bg_color=F4EDE1&color=7A7064&line=C8322B&point=2F6B5F&area=true&area_color=C9952B&hide_border=true&radius=16&custom_title=Contribution%20activity" alt="Contribution activity graph" />
 </p>
 
 <p align="center">
@@ -83,10 +83,10 @@ Only add a cover image if it's a real screenshot of the project.
 
 <img src="./assets/title-contact.svg" width="100%" alt="04 — Let's talk" />
 
-Always happy to talk about product engineering, AI in real-world apps, or an interesting problem you're stuck on.
+If you're in Saigon, the cà phê sữa đá is on me. If not, email works too — I'm always happy to talk product engineering, AI in real-world apps, or a problem you're stuck on.
 
 <p>
-  <a href="mailto:laquanghuy231100@gmail.com"><img src="https://img.shields.io/badge/Say_hello-laquanghuy231100%40gmail.com-3B82F6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
+  <a href="mailto:laquanghuy231100@gmail.com"><img src="https://img.shields.io/badge/M%E1%BB%9Di_c%C3%A0_ph%C3%AA-laquanghuy231100%40gmail.com-C8322B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
 </p>
 
-<p align="center"><sub>Designed and built by La Quang Huy · Ho Chi Minh City · 2026</sub></p>
+<p align="center"><sub>Made in Sài Gòn by La Quang Huy · stamped 2026</sub></p>
