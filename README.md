@@ -10,6 +10,12 @@
 
 <br>
 
+<p align="center">
+  <img src="./assets/manifesto.svg" width="100%" alt="Why me: I don't just write features. I build products, end to end. UI, APIs, mobile apps, databases, cloud and now AI." />
+</p>
+
+<br>
+
 <img src="./assets/title-about.svg" width="100%" alt="01 — About me" />
 
 I'm **La Quang Huy**, a full-stack engineer with **6+ years** of turning ideas into products people actually use. I work across the whole stack — **frontend, backend, mobile, database design and cloud infrastructure** — and I'm most at home in TypeScript-first codebases where architecture, performance and clean state management matter.
@@ -17,76 +23,20 @@ I'm **La Quang Huy**, a full-stack engineer with **6+ years** of turning ideas i
 Lately I'm spending most of my curiosity on **AI and modern software architecture**: RAG systems, AI agents and getting LLM features to behave reliably in production.
 
 <p align="center">
-  <img src="./assets/glance.svg" width="100%" alt="At a glance: 6+ years full-stack; frontend, backend and mobile; database design and cloud; AI and modern architecture" />
+  <img src="./assets/about.svg" width="100%" alt="At a glance: 6+ years full-stack, end-to-end frontend/backend/mobile, database and cloud, AI. Domains: real estate, eCommerce and B2B, social platforms, logistics, SaaS, AI-native products, payments, mini apps, tech consulting. How I work: end-to-end ownership, type-safe by default, performance first, quick to adapt." />
 </p>
 
-### Domains I've built for
-
-<table>
-<tr>
-<td width="33%" valign="top"><b>Real estate & luxury services</b><br><sub>Premium platforms and service-booking apps for high-income customers.</sub></td>
-<td width="33%" valign="top"><b>eCommerce & B2B marketplace</b><br><sub>Multi-sided commerce for suppliers, wholesalers and business buyers.</sub></td>
-<td width="33%" valign="top"><b>Social platforms</b><br><sub>Products built around users, content and interaction.</sub></td>
-</tr>
-<tr>
-<td width="33%" valign="top"><b>Logistics</b><br><sub>Operational platforms that bring visibility and data to the supply chain.</sub></td>
-<td width="33%" valign="top"><b>SaaS</b><br><sub>Multi-tenant apps, auth & RBAC, subscriptions and admin dashboards.</sub></td>
-<td width="33%" valign="top"><b>AI-native products</b><br><sub>RAG pipelines, AI agents, MCP workflows, GPT & Claude integrations.</sub></td>
-</tr>
-<tr>
-<td width="33%" valign="top"><b>Payments</b><br><sub>PayPal, Stripe, VietQR, MoMo and Smart Banking — integrations and migrations.</sub></td>
-<td width="33%" valign="top"><b>Mini-app ecosystems</b><br><sub>Zalo, Telegram and Lark Suite mini apps.</sub></td>
-<td width="33%" valign="top"><b>Tech consulting & delivery</b><br><sub>End-to-end builds across industries, stacks and project scopes.</sub></td>
-</tr>
-</table>
-
-### How I work
-
-> **End-to-end ownership** — I'd rather understand the whole loop than hand off half of it.<br>
-> **Type-safe by default** — if the compiler can catch it, users shouldn't have to.<br>
-> **Performance is a feature** — measure first, then optimise.<br>
-> **Quick to adapt** — new domain, new stack, same standards.
-
-### Education
-
-<table>
-<tr>
-<td width="33%" valign="top"><sub>2024 – 2026</sub><br><b>M.Sc. Computer Science</b><br><sub>Ho Chi Minh City University of Technology (HCMUT)</sub></td>
-<td width="33%" valign="top"><sub>2018 – 2022</sub><br><b>Information Technology</b><br><sub>HCMC University of Technology and Education (HCMUTE)</sub></td>
-<td width="33%" valign="top"><sub>certifications & languages</sub><br><b>Scrum Practice</b> <sub>· Axon Active, 2022</sub><br><b>English</b> <sub>· IELTS 6.5</sub> · <b>Vietnamese</b> <sub>· native</sub></td>
-</tr>
-</table>
+<p align="center">
+  <img src="./assets/credentials.svg" width="100%" alt="Education: M.Sc. Computer Science, HCMUT 2024–2026; Information Technology, HCMUTE 2018–2022; Scrum Practice, Axon Active 2022; English IELTS 6.5, Vietnamese native" />
+</p>
 
 <br>
 
 <img src="./assets/title-stack.svg" width="100%" alt="02 — Tech stack" />
 
-<table>
-<tr>
-<td width="140"><b>Frontend</b></td>
-<td><img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxtjs,ts,tailwind" height="48" alt="React, Next.js, Vue.js, Nuxt.js, TypeScript, Tailwind CSS" /></td>
-</tr>
-<tr>
-<td><b>Backend</b></td>
-<td><img src="https://skillicons.dev/icons?i=nodejs,java,python,fastapi,spring,laravel" height="48" alt="Node.js, Java, Python, FastAPI, Spring Boot, Laravel" /></td>
-</tr>
-<tr>
-<td><b>Mobile</b></td>
-<td><img src="https://skillicons.dev/icons?i=react,flutter,swift" height="48" alt="React Native, Flutter, SwiftUI" /></td>
-</tr>
-<tr>
-<td><b>Database</b></td>
-<td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase" height="48" alt="PostgreSQL, MySQL, MongoDB, Redis, Supabase" /></td>
-</tr>
-<tr>
-<td><b>Infrastructure</b></td>
-<td><img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,git,githubactions" height="48" alt="AWS, Docker, Kubernetes, Git, GitHub Actions" /></td>
-</tr>
-<tr>
-<td><b>AI</b></td>
-<td>LangChain · RAG · AI agents · MCP · VectorDB · GPT & Claude</td>
-</tr>
-</table>
+<p align="center">
+  <img src="./assets/stack.svg" width="100%" alt="Tech stack — Frontend: React, Next.js, Vue, Nuxt, TypeScript, JavaScript, Astro, Tailwind, shadcn/ui, Redux, TanStack Query, HTML5, CSS. Backend: Node.js, Express, Spring Boot, Java, Laravel, PHP, Python, Flask, FastAPI, GraphQL, Kafka. Mobile: React Native, Expo, Flutter, SwiftUI. Database: PostgreSQL, MySQL, MongoDB, Redis, Supabase. Cloud and DevOps: AWS, GCP, Docker, Kubernetes, Nginx, GitHub Actions, GitLab CI, Jenkins, Git. AI: LangChain, Claude, GPT, RAG, MCP. Quality and ops: Jest, Cypress, Datadog, New Relic, Jira." />
+</p>
 
 <!--
 FEATURED PROJECTS — copy one card per project, then remove this comment.
