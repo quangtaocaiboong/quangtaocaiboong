@@ -1,41 +1,33 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="La Quang Huy — Full-stack Engineer. Product-minded Developer. 6+ years building web, mobile and backend systems." />
+  <img src="./assets/hero.svg" width="100%" alt="La Quang Huy — Full-stack engineer. Product-minded developer. 6+ years in production. Based in Ho Chi Minh City. Web, mobile, backend and AI." />
 </p>
 
 <p align="center">
-  <a href="https://github.com/quangtaocaiboong"><img src="https://img.shields.io/badge/GitHub-quangtaocaiboong-1C1A17?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="mailto:laquanghuy231100@gmail.com"><img src="https://img.shields.io/badge/Email-laquanghuy231100%40gmail.com-C8322B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/S%C3%A0i_G%C3%B2n-Vi%E1%BB%87t_Nam-2F6B5F?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Ho Chi Minh City" />
-</p>
-
-<br>
-
-<p align="center">
-  <img src="./assets/manifesto.svg" width="100%" alt="A postcard from Saigon — Why me: I don't just write features. I build products, end to end. UI, APIs, mobile apps, databases, cloud and now AI. — Huy" />
-</p>
-
-<br>
-
-<img src="./assets/title-about.svg" width="100%" alt="01 — About me" />
-
-I'm **La Quang Huy**, a full-stack engineer with **6+ years** of turning ideas into products people actually use. I work across the whole stack — **frontend, backend, mobile, database design and cloud infrastructure** — and I'm most at home in TypeScript-first codebases where architecture, performance and clean state management matter.
-
-Lately I'm spending most of my curiosity on **AI and modern software architecture**: RAG systems, AI agents and getting LLM features to behave reliably in production.
-
-<p align="center">
-  <img src="./assets/about.svg" width="100%" alt="At a glance: 6+ years full-stack, end-to-end frontend/backend/mobile, database and cloud, AI. Domains: real estate, eCommerce and B2B, social platforms, logistics, SaaS, AI-native products, payments, mini apps, tech consulting. How I work: end-to-end ownership, type-safe by default, performance first, quick to adapt." />
+  <a href="https://github.com/quangtaocaiboong"><img src="https://img.shields.io/badge/GitHub-quangtaocaiboong-111111?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:laquanghuy231100@gmail.com"><img src="https://img.shields.io/badge/Email-laquanghuy231100%40gmail.com-FF4F00?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Based_in-Ho_Chi_Minh_City-111111?style=flat-square&logo=googlemaps&logoColor=white" alt="Based in Ho Chi Minh City" />
 </p>
 
 <p align="center">
-  <img src="./assets/credentials.svg" width="100%" alt="Education: M.Sc. Computer Science, HCMUT 2024–2026; Information Technology, HCMUTE 2018–2022; Scrum Practice, Axon Active 2022; English IELTS 6.5, Vietnamese native" />
+  <img src="./assets/manifesto.svg" width="100%" alt="Statement: I don't just write features. I build products, end to end. UI to production; six years in; now AI." />
 </p>
 
 <br>
 
-<img src="./assets/title-stack.svg" width="100%" alt="02 — Tech stack" />
+<img src="./assets/title-about.svg" width="100%" alt="01 About" />
+
+I'm **La Quang Huy**, a full-stack engineer with **6+ years** of turning ideas into products people actually use. I work across the whole stack — **frontend, backend, mobile, database design and cloud infrastructure** — and I'm most at home in TypeScript-first codebases where architecture, performance and clean state management matter. Lately, most of my curiosity goes into **AI and modern software architecture**.
 
 <p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="Tech stack — Frontend: React, Next.js, Vue, Nuxt, TypeScript, JavaScript, Astro, Tailwind, shadcn/ui, Redux, TanStack Query, HTML5, CSS. Backend: Node.js, Express, Spring Boot, Java, Laravel, PHP, Python, Flask, FastAPI, GraphQL, Kafka. Mobile: React Native, Expo, Flutter, SwiftUI. Database: PostgreSQL, MySQL, MongoDB, Redis, Supabase. Cloud and DevOps: AWS, GCP, Docker, Kubernetes, Nginx, GitHub Actions, GitLab CI, Jenkins, Git. AI: LangChain, Claude, GPT, RAG, MCP. Quality and ops: Jest, Cypress, Datadog, New Relic, Jira." />
+  <img src="./assets/about.svg" width="100%" alt="At a glance: 6+ years full-stack; end-to-end frontend, backend and mobile; database and cloud; AI. Domains: real estate and luxury services, eCommerce and B2B marketplace, social platforms, logistics, SaaS, AI-native products, payments, mini-app ecosystems, tech consulting. Principles: own the whole loop, type-safe by default, measure then optimise, same standard anywhere. Education: M.Sc. Computer Science HCMUT 2024–2026; Information Technology HCMUTE 2018–2022; Scrum Practice, Axon Active 2022; IELTS 6.5; Vietnamese native." />
+</p>
+
+<br>
+
+<img src="./assets/title-stack.svg" width="100%" alt="02 Stack" />
+
+<p align="center">
+  <img src="./assets/stack.svg" width="100%" alt="Tech stack — Frontend: React, Next.js, Vue, Nuxt, TypeScript, JavaScript, Astro, Tailwind, shadcn/ui, Redux, TanStack Query, HTML5, CSS. Backend: Node.js, Express, Spring Boot, Java, Laravel, PHP, Python, Flask, FastAPI, GraphQL, Kafka. Mobile: React Native, Expo, Flutter, SwiftUI. Data: PostgreSQL, MySQL, MongoDB, Redis, Supabase. Cloud and DevOps: AWS, GCP, Docker, Kubernetes, Nginx, GitHub Actions, GitLab CI, Jenkins, Git. AI: LangChain, Claude, GPT, RAG, MCP. Quality: Jest, Cypress, Datadog, New Relic, Jira." />
 </p>
 
 <!--
@@ -60,15 +52,15 @@ Only add a cover image if it's a real screenshot of the project.
 
 <br>
 
-<img src="./assets/title-github.svg" width="100%" alt="03 — On GitHub" />
+<img src="./assets/title-github.svg" width="100%" alt="03 GitHub" />
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=quangtaocaiboong&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&border_radius=16&bg_color=F4EDE1&title_color=C8322B&icon_color=2F6B5F&text_color=1C1A17&ring_color=C8322B" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=quangtaocaiboong&layout=compact&langs_count=8&hide_border=true&border_radius=16&bg_color=F4EDE1&title_color=C8322B&text_color=1C1A17" alt="Most used languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=quangtaocaiboong&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&border_radius=0&bg_color=F2F0EB&title_color=FF4F00&icon_color=111111&text_color=111111&ring_color=FF4F00" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=quangtaocaiboong&layout=compact&langs_count=8&hide_border=true&border_radius=0&bg_color=F2F0EB&title_color=FF4F00&text_color=111111" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=quangtaocaiboong&bg_color=F4EDE1&color=7A7064&line=C8322B&point=2F6B5F&area=true&area_color=C9952B&hide_border=true&radius=16&custom_title=Contribution%20activity" alt="Contribution activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=quangtaocaiboong&bg_color=F2F0EB&color=6E6E6E&line=FF4F00&point=111111&area=true&area_color=FF4F00&hide_border=true&radius=0&custom_title=Contribution%20activity" alt="Contribution activity graph" />
 </p>
 
 <p align="center">
@@ -81,12 +73,12 @@ Only add a cover image if it's a real screenshot of the project.
 
 <br>
 
-<img src="./assets/title-contact.svg" width="100%" alt="04 — Let's talk" />
+<img src="./assets/title-contact.svg" width="100%" alt="04 Contact" />
 
-If you're in Saigon, the cà phê sữa đá is on me. If not, email works too — I'm always happy to talk product engineering, AI in real-world apps, or a problem you're stuck on.
+Always happy to talk about product engineering, AI in real-world apps, or a problem you're stuck on. The fastest way to reach me is email.
 
 <p>
-  <a href="mailto:laquanghuy231100@gmail.com"><img src="https://img.shields.io/badge/M%E1%BB%9Di_c%C3%A0_ph%C3%AA-laquanghuy231100%40gmail.com-C8322B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
+  <a href="mailto:laquanghuy231100@gmail.com"><img src="https://img.shields.io/badge/Say_hello-laquanghuy231100%40gmail.com-FF4F00?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
 </p>
 
-<p align="center"><sub>Made in Sài Gòn by La Quang Huy · stamped 2026</sub></p>
+<p align="center"><sub>La Quang Huy · Ho Chi Minh City · 2026</sub></p>
