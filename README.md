@@ -45,12 +45,7 @@ Only add a cover image if it's a real screenshot of the project.
 <img src="./assets/title-github.svg" width="100%" alt="03 — GitHub" />
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=quangtaocaiboong&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&border_radius=20&bg_color=111111&title_color=D2F65A&icon_color=D2F65A&text_color=EDEDED&ring_color=D2F65A" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=quangtaocaiboong&layout=compact&langs_count=8&hide_border=true&border_radius=20&bg_color=111111&title_color=D2F65A&text_color=EDEDED" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=quangtaocaiboong&bg_color=111111&color=8A8A8A&line=D2F65A&point=EDEDED&area=true&area_color=D2F65A&hide_border=true&radius=20&custom_title=Contribution%20activity" alt="Contribution activity graph" />
+  <img src="https://raw.githubusercontent.com/quangtaocaiboong/quangtaocaiboong/output/github-stats.svg" width="100%" alt="GitHub stats: contributions, commits, pull requests, repositories, contribution activity and languages — rebuilt daily" />
 </p>
 
 <p align="center">
