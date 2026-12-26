@@ -1,0 +1,436 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="585" viewBox="0 0 1200 585" role="img" aria-label="GitHub stats: 51 contributions in the last year, 3 repositories"><defs><linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E2E2E"/><stop offset="1" stop-color="#181818"/></linearGradient></defs><rect width="1200" height="585" rx="24" fill="#0A0A0A"/><rect x="12.5" y="12.5" width="284.0" height="139" rx="20" fill="#111111" stroke="url(#edge)"/>
+<text x="34.0" y="46" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="600" fill="#8A8A8A" text-anchor="start" letter-spacing="1.2">CONTRIBUTIONS</text>
+<text x="32.0" y="106" font-family="'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="46" font-weight="700" fill="#D2F65A" text-anchor="start" letter-spacing="-1.5">51</text>
+<text x="34.0" y="132" font-family="'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#8A8A8A" text-anchor="start" letter-spacing="0">in the last year</text>
+<rect x="309.5" y="12.5" width="284.0" height="139" rx="20" fill="#111111" stroke="url(#edge)"/>
+<text x="331.0" y="46" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="600" fill="#8A8A8A" text-anchor="start" letter-spacing="1.2">COMMITS</text>
+<text x="329.0" y="106" font-family="'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="46" font-weight="700" fill="#EDEDED" text-anchor="start" letter-spacing="-1.5">43</text>
+<text x="331.0" y="132" font-family="'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#8A8A8A" text-anchor="start" letter-spacing="0">last year, incl. private</text>
+<rect x="606.5" y="12.5" width="284.0" height="139" rx="20" fill="#111111" stroke="url(#edge)"/>
+<text x="628.0" y="46" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="600" fill="#8A8A8A" text-anchor="start" letter-spacing="1.2">PULL REQUESTS</text>
+<text x="626.0" y="106" font-family="'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="46" font-weight="700" fill="#EDEDED" text-anchor="start" letter-spacing="-1.5">6</text>
+<text x="628.0" y="132" font-family="'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#8A8A8A" text-anchor="start" letter-spacing="0">last year</text>
+<rect x="903.5" y="12.5" width="284.0" height="139" rx="20" fill="#111111" stroke="url(#edge)"/>
+<text x="925.0" y="46" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="600" fill="#8A8A8A" text-anchor="start" letter-spacing="1.2">REPOSITORIES</text>
+<text x="923.0" y="106" font-family="'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="46" font-weight="700" fill="#EDEDED" text-anchor="start" letter-spacing="-1.5">3</text>
+<text x="925.0" y="132" font-family="'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#8A8A8A" text-anchor="start" letter-spacing="0">public, non-fork</text>
+<rect x="12.5" y="164.5" width="1175" height="246" rx="20" fill="#111111" stroke="url(#edge)"/>
+<text x="34" y="198" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="600" fill="#8A8A8A" text-anchor="start" letter-spacing="1.2">CONTRIBUTION ACTIVITY</text>
+<rect x="98.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="98.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="98.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="98.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="98.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="98.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="98.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="117.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="117.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="117.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="117.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="117.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="117.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="117.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<text x="136.5" y="226" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="500" fill="#4A4A4A" text-anchor="start" letter-spacing="0">Jan</text>
+<rect x="136.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="136.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="136.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="136.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="136.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="136.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="136.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="155.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="155.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="155.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="155.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="155.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="155.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="155.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="174.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="174.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="174.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="174.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="174.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="174.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="174.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="193.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="193.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="193.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="193.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="193.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="193.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="193.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<text x="212.5" y="226" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="500" fill="#4A4A4A" text-anchor="start" letter-spacing="0">Feb</text>
+<rect x="212.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="212.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="212.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="212.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="212.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="212.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="212.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="231.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="231.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="231.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="231.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="231.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="231.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="231.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="250.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="250.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="250.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="250.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="250.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="250.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="250.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="269.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="269.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="269.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="269.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="269.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="269.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="269.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<text x="288.5" y="226" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="500" fill="#4A4A4A" text-anchor="start" letter-spacing="0">Mar</text>
+<rect x="288.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="288.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="288.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="288.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="288.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="288.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="288.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="307.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="307.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="307.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="307.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="307.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="307.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="307.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="326.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="326.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="326.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="326.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="326.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="326.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="326.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="345.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="345.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="345.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="345.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="345.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="345.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="345.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="364.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="364.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="364.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="364.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="364.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="364.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="364.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<text x="383.5" y="226" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="500" fill="#4A4A4A" text-anchor="start" letter-spacing="0">Apr</text>
+<rect x="383.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="383.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="383.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="383.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="383.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="383.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="383.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="402.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="402.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="402.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="402.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="402.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="402.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="402.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="421.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="421.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="421.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="421.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="421.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="421.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="421.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="440.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="440.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="440.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="440.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="440.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="440.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="440.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<text x="459.5" y="226" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="500" fill="#4A4A4A" text-anchor="start" letter-spacing="0">May</text>
+<rect x="459.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="459.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="459.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="459.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="459.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="459.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="459.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="478.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="478.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="478.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="478.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="478.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="478.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="478.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="497.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="497.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="497.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="497.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="497.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="497.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="497.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="516.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="516.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="516.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="516.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="516.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="516.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="516.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="535.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="535.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="535.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="535.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="535.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="535.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="535.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<text x="554.5" y="226" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="500" fill="#4A4A4A" text-anchor="start" letter-spacing="0">Jun</text>
+<rect x="554.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="554.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="554.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="554.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="554.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="554.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="554.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="573.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="573.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="573.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="573.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="573.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="573.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="573.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="592.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="592.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="592.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="592.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="592.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="592.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="592.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="611.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="611.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="611.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="611.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="611.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="611.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="611.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<text x="630.5" y="226" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="500" fill="#4A4A4A" text-anchor="start" letter-spacing="0">Jul</text>
+<rect x="630.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="630.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="630.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="630.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="630.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="630.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="630.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="649.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="649.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="649.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="649.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="649.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="649.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="649.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="668.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="668.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="668.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="668.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="668.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="668.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="668.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="687.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="687.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="687.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="687.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="687.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="687.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="687.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<text x="706.5" y="226" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="500" fill="#4A4A4A" text-anchor="start" letter-spacing="0">Aug</text>
+<rect x="706.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="706.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="706.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="706.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="706.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="706.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="706.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="725.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="725.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="725.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="725.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="725.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="725.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="725.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="744.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="744.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="744.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="744.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="744.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="744.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="744.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="763.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="763.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="763.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="763.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="763.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="763.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="763.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="782.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="782.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="782.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="782.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="782.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="782.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="782.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<text x="801.5" y="226" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="500" fill="#4A4A4A" text-anchor="start" letter-spacing="0">Sep</text>
+<rect x="801.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="801.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="801.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="801.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="801.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="801.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="801.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="820.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="820.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="820.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="820.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="820.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="820.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="820.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="839.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="839.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="839.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="839.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="839.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="839.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="839.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="858.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="858.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="858.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="858.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="858.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="858.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="858.5" y="348" width="15" height="15" rx="4" fill="#D2F65A"/>
+<text x="877.5" y="226" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="500" fill="#4A4A4A" text-anchor="start" letter-spacing="0">Oct</text>
+<rect x="877.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="877.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="877.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="877.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="877.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="877.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="877.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="896.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="896.5" y="253" width="15" height="15" rx="4" fill="#5C7220"/>
+<rect x="896.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="896.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="896.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="896.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="896.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="915.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="915.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="915.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="915.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="915.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="915.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="915.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="934.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="934.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="934.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="934.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="934.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="934.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="934.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<text x="953.5" y="226" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="500" fill="#4A4A4A" text-anchor="start" letter-spacing="0">Nov</text>
+<rect x="953.5" y="234" width="15" height="15" rx="4" fill="#33401A"/>
+<rect x="953.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="953.5" y="272" width="15" height="15" rx="4" fill="#33401A"/>
+<rect x="953.5" y="291" width="15" height="15" rx="4" fill="#33401A"/>
+<rect x="953.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="953.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="953.5" y="348" width="15" height="15" rx="4" fill="#33401A"/>
+<rect x="972.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="972.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="972.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="972.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="972.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="972.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="972.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="991.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="991.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="991.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="991.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="991.5" y="310" width="15" height="15" rx="4" fill="#D2F65A"/>
+<rect x="991.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="991.5" y="348" width="15" height="15" rx="4" fill="#33401A"/>
+<rect x="1010.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1010.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1010.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1010.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1010.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1010.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1010.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1029.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1029.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1029.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1029.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1029.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1029.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1029.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<text x="1048.5" y="226" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="500" fill="#4A4A4A" text-anchor="start" letter-spacing="0">Dec</text>
+<rect x="1048.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1048.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1048.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1048.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1048.5" y="310" width="15" height="15" rx="4" fill="#33401A"/>
+<rect x="1048.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1048.5" y="348" width="15" height="15" rx="4" fill="#D2F65A"/>
+<rect x="1067.5" y="234" width="15" height="15" rx="4" fill="#33401A"/>
+<rect x="1067.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1067.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1067.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1067.5" y="310" width="15" height="15" rx="4" fill="#33401A"/>
+<rect x="1067.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1067.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1086.5" y="234" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1086.5" y="253" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1086.5" y="272" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1086.5" y="291" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1086.5" y="310" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1086.5" y="329" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="1086.5" y="348" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<text x="962.5" y="395" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="500" fill="#4A4A4A" text-anchor="end" letter-spacing="0">Less</text>
+<rect x="970.5" y="385" width="15" height="15" rx="4" fill="#1A1A1A"/>
+<rect x="989.5" y="385" width="15" height="15" rx="4" fill="#33401A"/>
+<rect x="1008.5" y="385" width="15" height="15" rx="4" fill="#5C7220"/>
+<rect x="1027.5" y="385" width="15" height="15" rx="4" fill="#93B532"/>
+<rect x="1046.5" y="385" width="15" height="15" rx="4" fill="#D2F65A"/>
+<text x="1101.5" y="395" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="500" fill="#4A4A4A" text-anchor="end" letter-spacing="0">More</text>
+<rect x="12.5" y="423.5" width="1175" height="149" rx="20" fill="#111111" stroke="url(#edge)"/>
+<text x="34" y="457" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="600" fill="#8A8A8A" text-anchor="start" letter-spacing="1.2">LANGUAGES ACROSS MY REPOS</text>
+<clipPath id="bar"><rect x="34" y="477" width="1132" height="12" rx="6"/></clipPath><g clip-path="url(#bar)">
+<rect x="34.0" y="477" width="445.2" height="12" fill="#D2F65A"/>
+<rect x="478.2" y="477" width="414.8" height="12" fill="#EDEDED"/>
+<rect x="892.1" y="477" width="259.1" height="12" fill="#8A8A8A"/>
+<rect x="1150.2" y="477" width="9.9" height="12" fill="#93B532"/>
+<rect x="1159.1" y="477" width="7.8" height="12" fill="#5C7220"/>
+<rect x="1165.9" y="477" width="1.1" height="12" fill="#4A4A4A"/>
+</g>
+<circle cx="39.0" cy="515" r="5" fill="#D2F65A"/>
+<text x="52.0" y="519" font-family="'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#EDEDED" text-anchor="start" letter-spacing="0">TypeScript</text>
+<text x="381.3333333333333" y="519" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="500" fill="#8A8A8A" text-anchor="end" letter-spacing="0">39.2%</text>
+<circle cx="416.3333333333333" cy="515" r="5" fill="#EDEDED"/>
+<text x="429.3333333333333" y="519" font-family="'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#EDEDED" text-anchor="start" letter-spacing="0">Jupyter Notebook</text>
+<text x="758.6666666666666" y="519" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="500" fill="#8A8A8A" text-anchor="end" letter-spacing="0">36.6%</text>
+<circle cx="793.6666666666666" cy="515" r="5" fill="#8A8A8A"/>
+<text x="806.6666666666666" y="519" font-family="'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#EDEDED" text-anchor="start" letter-spacing="0">Python</text>
+<text x="1136.0" y="519" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="500" fill="#8A8A8A" text-anchor="end" letter-spacing="0">22.8%</text>
+<circle cx="39.0" cy="543" r="5" fill="#93B532"/>
+<text x="52.0" y="547" font-family="'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#EDEDED" text-anchor="start" letter-spacing="0">PLpgSQL</text>
+<text x="381.3333333333333" y="547" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="500" fill="#8A8A8A" text-anchor="end" letter-spacing="0">0.8%</text>
+<circle cx="416.3333333333333" cy="543" r="5" fill="#5C7220"/>
+<text x="429.3333333333333" y="547" font-family="'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#EDEDED" text-anchor="start" letter-spacing="0">CSS</text>
+<text x="758.6666666666666" y="547" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="500" fill="#8A8A8A" text-anchor="end" letter-spacing="0">0.6%</text>
+<circle cx="793.6666666666666" cy="543" r="5" fill="#4A4A4A"/>
+<text x="806.6666666666666" y="547" font-family="'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#EDEDED" text-anchor="start" letter-spacing="0">Other</text>
+<text x="1136.0" y="547" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="500" fill="#8A8A8A" text-anchor="end" letter-spacing="0">0.0%</text></svg>
